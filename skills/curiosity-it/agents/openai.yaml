@@ -1,0 +1,4 @@
+interface:
+  display_name: "Curiosità"
+  short_description: "Scopri un presupposto implicito e mettilo alla prova."
+  default_prompt: "$curiosity-it Perché la mia fila è sempre la più lenta?"
