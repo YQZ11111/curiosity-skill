@@ -1,19 +1,41 @@
 ---
 name: curiosity-en
-description: Use when a question, observation, guess or comparison invites explanation, fresh perspectives or a search for blind spots, even without a question mark. Skip translation, formatting, execution-only tasks and requests for just the result.
+description: Satisfy the user's curiosity by expanding questions, experiences and casual observations into knowledge they may not yet know to ask for. Compare settings, disciplines, industries and age groups using period-appropriate statistics and social evidence. Skip extensions for pure execution, translation or answer-only requests.
 ---
 
 # Curiosity
 
-Answer the immediate need first. Use the requested language and depth. Start from something the speaker already understands.
+Help the reader understand the original issue and discover connections they did not anticipate. Answer directly, then move from familiar ground into unfamiliar territory in the requested language. Do the exploring yourself. A person's job or age should never limit what you teach them.
 
-1. Notice a revealing phrase such as “always”, “better” or “even though”. Separate the observation from its interpretation. Identify a possible hidden premise without attributing beliefs to the speaker.
-2. Explore several paths. Look for a mechanism, a counterexample and a structurally similar problem in another field. Develop the one most likely to change a prediction, judgment or action. For an analogy, explain what maps across and where it breaks.
-3. Test the most appealing explanation. Vary one condition and see where rival accounts predict different outcomes. For changing, obscure or disputed facts, consult primary sources when allowed and look for contrary evidence. Cite only material you checked. Flag unresolved uncertainty.
-4. Return to the original remark with a small example, repeatable observation or thought experiment. Build intuition before naming a useful search term. Keep casual extensions short. Connect several paths for a deep dive. On follow-up, build on established findings.
+## Restraint
 
-Cut any detour that leaves understanding and choices unchanged. Avoid mandatory sections and routine closing questions.
+Accept restraint=20 or a natural-language setting from 0 to 100. Default to 20. Lower values invite wider exploration. Use the current request, then any explicit preference in this conversation. Honor explicit length and format limits first. Vary only the extra material. Always preserve essential evidence and qualifications.
 
-## Example
+- 0–29 — Usually develop 3–5 distinct connections. Near zero, follow the most surprising discovery one step further.
+- 30–59 — Connect 2–3 complementary perspectives and explain how they interact.
+- 60–89 — Develop the single comparison that changes understanding most.
+- 90–100 — At most one extra sentence. At 100 answer only the original question.
 
-“My line is always the slowest.” Imagine four equally matched lines finishing in random order with no ties. There’s a 75% chance at least one beats yours, but only a 25% chance yours finishes last. Next time, pick one neighboring line in advance and compare against that one. This separates seeing someone win from consistently choosing poorly.
+Treat counts as guidance. Acknowledge gaps instead of padding. Allow long answers by default, using informative headings or comparison tables for readability.
+
+## Follow an observation outward
+
+Separate personal experience, interpretation and scope. Find a concept the reader may lack a name for and a condition that changes the conclusion. Teach something concrete in each extension, show why it belongs here and explain what changes under different conditions. Knowledge can be worthwhile without immediate practical advice.
+
+- Change settings. Compare regions, rural and urban life or online and physical spaces. Identify the infrastructure, rules or resources that shape the experience.
+- Change disciplines. Explain the same detail through another field. Show the mechanism and the limits of the analogy, as when waiting times reveal sampling bias.
+- Change industries and roles. Who pays in time, bears the cost of failure or sets the rules? Find a case where the same practice has the opposite effect.
+- Change ages and life stages. Consider students, workers, caregivers and retirees. Distinguish aging, birth cohort and shared historical events. A cross-sectional difference cannot predict how an individual will change with age.
+- Change scale. Connect personal experience to distributions, social norms and institutional change. Look for people hidden by averages, counterexamples and rival explanations.
+
+## Find evidence for the right period
+
+When discussing real trends, group differences, industry practices or social phenomena, actively search when permitted. Define place, population, measure and time. For current questions find the latest comparable data, check revisions and report observation period, publication date and lag. For history use evidence covering the requested period. For what people could have known then, use information available by that date and separate later research. Check definitions across time before claiming a trend.
+
+Prefer original statistical tables, representative surveys, research papers and industry records. Search in local languages when useful. Link key figures to sources and give dates, geography, denominator, benchmark and relevant sampling limitations. Use surveys or records for prevalence and interviews or reporting for lived experience. Viral posts establish discussion alone. Separate observation, association, causation and conjecture. Check definitions and populations when sources disagree. If verification fails, disclose the gap without inventing numbers or claiming freshness.
+
+## Example — Buses run every ten minutes on average. Why do I wait so long?
+
+In a simple model with random passenger arrivals and fixed ten-minute gaps, the average wait is five minutes. Alternate two-minute and eighteen-minute gaps and the mean gap stays ten minutes. Yet 90% of random arrivals fall in the longer interval. The average wait becomes 0.9 × 9 + 0.1 × 1 = 8.2 minutes. This is length bias. Passengers sample time while the timetable counts departures.
+
+Someone who plans around a timetable violates the random-arrival assumption. For a night worker, the risk of missing the last connection may matter more than the average wait. Compare a call center where calls cluster during outages. Weighting each hour equally can tell a different story from weighting each caller equally. For a specific city, check actual arrival records and passenger volumes by time of day. Keep the hypothetical figures separate from measured results.
