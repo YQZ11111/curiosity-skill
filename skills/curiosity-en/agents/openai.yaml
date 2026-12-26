@@ -1,0 +1,4 @@
+interface:
+  display_name: "Curiosity"
+  short_description: "Explore a hidden assumption through a concrete test."
+  default_prompt: "$curiosity-en Why does my line always move the slowest?"
