@@ -1,0 +1,4 @@
+interface:
+  display_name: "求知欲"
+  short_description: "从一句观察出发，探索背后的机制、反例与跨学科联系。"
+  default_prompt: "$curiosity-zh 我的队伍总是最慢的，为什么？"
